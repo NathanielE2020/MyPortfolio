@@ -1,407 +1,504 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Yohanna, Nathaniel Esla</div>
-      <div>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Yohanna Nathaniel Esla - Software Developer and Embedded Systems Engineer specializing in C#, .NET, ESP32, Raspberry Pi and IoT." />
+  <title>Yohanna Nathaniel Esla | Software Developer & Embedded Systems Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="desktop-nav">
+    <div class="logo">Yohanna, Nathaniel Esla</div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Skills</a></li>
+        <li><a href="#work-experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <nav id="hamburger-nav">
+    <div class="logo">Yohanna, Nathaniel Esla</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Skills</a></li>
+        <li><a href="#work-experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PROFILE -->
+  <section id="profile">
+    <div class="profilePic">
+      <img src="./assets/profile.png" alt="Yohanna Nathaniel Esla" />
+    </div>
+
+    <div class="section__text">
+      <p class="section__text__p1">Hello, I'm</p>
+      <h1 class="title">Yohanna, Nathaniel Esla</h1>
+
+      <p class="section__text__p2">
+        Software Developer | Embedded Systems Engineer
+      </p>
+
+      <div class="btn-container">
+        <button class="btn btn-color-2"
+          onclick="window.open('./assets/My_Resume.pdf', '_blank')">
+          Download CV
+        </button>
+
+        <button class="btn btn-color-1"
+          onclick="location.href='#contact'">
+          Contact Info
+        </button>
+      </div>
+
+      <div id="socials-container">
+        <img src="./assets/linkedin.png"
+          alt="LinkedIn profile"
+          class="icon"
+          onclick="window.open('https://www.linkedin.com/in/nathaniel-yohanna-0b7a41237', '_blank')" />
+
+        <img src="./assets/github.png"
+          alt="GitHub profile"
+          class="icon"
+          onclick="window.open('https://github.com/NathanielE2020', '_blank')" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <p class="section__text__p1">Get To Know More</p>
+    <h1 class="title">About Me</h1>
+
+    <div class="section-container">
+      <div class="section__pic-container">
+        <img src="./assets/profile1.png"
+          alt="Profile picture"
+          class="about-pic" />
+      </div>
+
+      <div class="about-details-container">
+        <div class="about-containers">
+
+          <div class="details-container">
+            <img src="./assets/experience.png"
+              alt="Experience icon"
+              class="icon" />
+            <h3>Experience</h3>
+            <p>2+ years<br />Software & Embedded Development</p>
+          </div>
+
+          <div class="details-container">
+            <img src="./assets/education.png"
+              alt="Education icon"
+              class="icon" />
+            <h3>Education</h3>
+            <p>B.Sc. Computer Science</p>
+          </div>
+
+        </div>
+
+        <div class="text-container">
+          <p>
+            I am a Software Developer and Embedded Systems Engineer
+            with over 2 years of experience building web applications
+            and practical hardware-software solutions.
+
+            My software development experience includes C#,
+            ASP.NET Core, JavaScript, and SQL databases. I also
+            work with ESP32 microcontrollers, Raspberry Pi,
+            Arduino, and IoT technologies.
+
+            I enjoy combining software and hardware technologies
+            to build useful, reliable systems that solve
+            real-world problems.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <img src="./assets/arrow.png"
+      alt="Arrow icon"
+      class="icon arrow"
+      onclick="location.href='#experience'" />
+  </section>
+
+  <!-- SKILLS -->
+  <section id="experience">
+    <p class="section__text__p1">Explore My Technical</p>
+    <h1 class="title">Skills</h1>
+
+    <div class="experience-details-container">
+      <div class="about-containers">
+
+        <!-- FRONTEND -->
+        <div class="details-container">
+          <h2 class="experience-sub-title">Frontend Development</h2>
+
+          <div class="article-container">
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>HTML5</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>CSS3</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>React</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>JavaScript</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Bootstrap</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Git & GitHub</h3></div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- BACKEND -->
+        <div class="details-container">
+          <h2 class="experience-sub-title">Backend Development</h2>
+
+          <div class="article-container">
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>C#</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>.NET / ASP.NET Core</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Entity Framework Core</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>SQL Server</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>MySQL</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>REST APIs</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Solidity</h3></div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- EMBEDDED SYSTEMS -->
+        <div class="details-container">
+          <h2 class="experience-sub-title">Embedded Systems & IoT</h2>
+
+          <div class="article-container">
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Embedded Systems</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>ESP32</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Raspberry Pi</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Arduino</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Embedded C/C++</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>IoT Development</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Microcontrollers</h3></div>
+            </article>
+
+            <article>
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <div><h3>Hardware-Software Integration</h3></div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <img src="./assets/arrow.png"
+      alt="Arrow icon"
+      class="icon arrow"
+      onclick="location.href='#work-experience'" />
+  </section>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <section id="work-experience">
+    <p class="section__text__p1">Where I've Applied My Skills</p>
+    <h1 class="title">Professional Experience</h1>
+
+    <div class="experience-details-container">
+      <div class="details-container">
+
+        <h2 class="experience-sub-title">Embedded Systems Engineer</h2>
+        <h3>Filter OS</h3>
+
+        <p>
+          Contributed to the design, development, and deployment
+          of an embedded access-control security system using
+          ESP32 microcontrollers integrated with a Raspberry Pi
+          running the system database.
+        </p>
+
+        <br />
+
+        <h3>Key Contributions</h3>
+
+        <ul style="text-align:left; margin:1rem 2rem; line-height:1.8;">
+          <li>Developed an embedded access-control security solution.</li>
+          <li>Integrated ESP32 microcontrollers with a Raspberry Pi.</li>
+          <li>Implemented database functionality on Raspberry Pi.</li>
+          <li>Successfully deployed the integrated system.</li>
+        </ul>
+
+      </div>
+    </div>
+
+    <img src="./assets/arrow.png"
+      alt="Arrow icon"
+      class="icon arrow"
+      onclick="location.href='#projects'" />
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <p class="section__text__p1">Browse My Recent Work</p>
+    <h1 class="title">Projects</h1>
+
+    <div class="experience-details-container">
+      <div class="about-containers">
+
+        <!-- ADAPTIVE LEARNING -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/project.png"
+              alt="Adaptive Learning System"
+              class="project-img" />
+          </div>
+
+          <h2 class="experience-sub-title project-title">
+            Adaptive Learning System
+          </h2>
+
+          <p>
+            A .NET-based learning platform focused on AI-assisted
+            academic content, automated quizzes, and video lessons
+            generated from academic PDFs.
+          </p>
+
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="window.open('https://github.com/NathanielE2020/AdaptiveLearningSystem', '_blank')">
+              GitHub
+            </button>
+
+            <button class="btn btn-color-2 project-btn"
+              onclick="window.open('https://adaptivelearningsystem.onrender.com', '_blank')">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+        <!-- SOLARGUARD -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/project1.png"
+              alt="SolarGuard smart lighting system"
+              class="project-img" />
+          </div>
+
+          <h2 class="experience-sub-title project-title">
+            SolarGuard Smart Lighting
+          </h2>
+
+          <p>
+            A smart solar-powered street-lighting system using
+            embedded hardware, sensors, wireless communication,
+            and a web dashboard.
+          </p>
+
+          <div class="btn-container">
+            <button class="btn btn-color-2 project-btn"
+              onclick="window.open('https://github.com/NathanielE2020/Solarguard', '_blank')">
+              GitHub
+            </button>
+
+            <button class="btn btn-color-2 project-btn"
+              onclick="window.open('https://solarguard-2wsn.onrender.com', '_blank')">
+              Live Demo
+            </button>
+          </div>
+        </div>
+
+        <!-- FILTER OS ACCESS CONTROL -->
+        <div class="details-container color-container">
+          <div class="article-container">
+            <img src="./assets/project3.png"
+              alt="Access Control Security System"
+              class="project-img" />
+          </div>
+
+          <h2 class="experience-sub-title project-title">
+            Access Control Security System
+          </h2>
+
+          <p>
+            A deployed embedded security system built with
+            ESP32 microcontrollers and a Raspberry Pi running
+            the system database.
+          </p>
+
+          <p><strong>Professional Project – Filter OS</strong></p>
+        </div>
+
+      </div>
+    </div>
+
+    <img src="./assets/arrow.png"
+      alt="Arrow icon"
+      class="icon arrow"
+      onclick="location.href='#contact'" />
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="section__text__p1">Get in Touch</p>
+    <h1 class="title">Contact Me</h1>
+
+    <div class="contact-info-upper-container">
+
+      <div class="contact-info-container">
+        <img src="./assets/email.png"
+          alt="Email icon"
+          class="icon contact-icon email-icon" />
+        <p>
+          <a href="mailto:nathanieleslayohanna2020@gmail.com">
+            nathanieleslayohanna2020@gmail.com
+          </a>
+        </p>
+      </div>
+
+      <div class="contact-info-container">
+        <img src="./assets/linkedin.png"
+          alt="LinkedIn icon"
+          class="icon contact-icon" />
+        <p>
+          <a href="https://www.linkedin.com/in/nathaniel-yohanna-0b7a41237"
+             target="_blank"
+             rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </p>
+      </div>
+
+      <div class="contact-info-container">
+        <img src="./assets/github.png"
+          alt="GitHub icon"
+          class="icon contact-icon" />
+        <p>
+          <a href="https://github.com/NathanielE2020"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <nav>
+      <div class="nav-links-container">
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
+          <li><a href="#experience">Skills</a></li>
+          <li><a href="#work-experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Yohanna, Nathaniel Esla</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="profilePic">
-        <img 
-          src="./assets/profile.png" 
-          alt="profile picture" 
-        />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Yohanna, Nathaniel Esla</h1>
-        <p class="section__text__p2">Software Developer</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/My_Resume.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
-        </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/nathaniel-yohanna-0b7a41237'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/NathanielE2020'"
-          />
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/profile1.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>2+ years <br />Web Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>B.Sc. Computer science</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-                I am a passionate Software Developer with over +2 years of experience in building web applications
-                using C#, ASP.NET Core, JavaScript. My expertise lies in developing scalable and maintainable solutions
-                that solve real-world problems.
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML5</h3>
-                  <!-- <p>Experienced</p> -->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS3</h3>
-                  <!-- <p>Experienced</p> -->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>React</h3>
-                  <!-- <p>Basic</p> -->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <!-- <p>Intermediate</p> -->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Bootstrap</h3>
-                  <!-- <p>Intermediate</p> -->
-                </div>
-              </article>
 
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git/Github</h3>
-                  <!-- <p>Intermediate</p> -->
-                </div>
-              </article>
+    <p>
+      Copyright &#169;
+      <span id="year"></span>
+      Yohanna Nathaniel Esla. All Rights Reserved.
+    </p>
+  </footer>
 
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SQL Server</h3>
-                  <!-- <p>Intermediate</p> -->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Solidity</h3>
-                  <!-- <p>Intermediate</p> -->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>C#</h3>
-                  <!-- <p>Intermediate</p> -->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>ASP.NET Core</h3>
-                  <!-- <p>Basic</p> -->
-                </div>
-              </article>
+  <script src="script.js"></script>
 
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Arduino</h3>
-                  <!-- <p>Intermediate</p> -->
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MySQL</h3>
-                  <!-- <p>Intermediate</p> -->
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project One</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/NathanielE2020'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.filter.com.ng/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project1.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/NathanielE2020'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.filter.com.ng/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Three</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='#'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://smarthome-theta-opal.vercel.app/index.html'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:examplemail@gmail.com">nathanieleslayohanna2020@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/nathaniel-yohanna-0b7a41237">LinkedIn</a></p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; <span id="year"></span> Yohanna Nathaniel Esla All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+</body>
 </html>
