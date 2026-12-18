@@ -6,134 +6,291 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <meta name="description" content="Yohanna Nathaniel Esla - Software Developer and Embedded Systems Engineer specializing in C#, .NET, ESP32, Raspberry Pi and IoT." />
-
-  <title>Yohanna Nathaniel Esla | Software Developer & Embedded Systems Engineer</title>
+  <title>Nathaniel Esla Yohanna | Software Developer</title>
 
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="mediaqueries.css" />
 
-  <!-- Additional responsive card styling -->
+  <!-- Portfolio layout improvements -->
   <style>
-    .portfolio-grid {
+    /* General improvements */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section {
+      scroll-margin-top: 40px;
+    }
+
+    /* Profile */
+    .section__text__p2 {
+      line-height: 1.6;
+    }
+
+    /* About cards */
+    #about .about-containers {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.5rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+
+    #about .details-container {
+      min-width: 0;
+    }
+
+    /* Skills: compact, balanced cards */
+    #experience .experience-details-container {
       width: 100%;
     }
 
-    .portfolio-card {
-      border: 1px solid rgb(163, 163, 163);
-      border-radius: 2rem;
-      padding: 1.5rem;
-      background: white;
-      text-align: center;
+    #experience .about-containers {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: stretch;
+      gap: 1.2rem;
+    }
+
+    #experience .skill-card {
       min-width: 0;
+      padding: 1.5rem 1.2rem;
       display: flex;
       flex-direction: column;
       justify-content: flex-start;
     }
 
-    .portfolio-card h2 {
-      font-size: 1.4rem;
+    #experience .experience-sub-title {
+      font-size: 1.35rem;
       margin-bottom: 1.2rem;
+      text-align: center;
+      min-height: 2.8rem;
     }
 
-    .portfolio-card h3 {
-      font-size: 1rem;
-      margin-bottom: 0.4rem;
-    }
-
-    .portfolio-card p {
-      line-height: 1.7;
-      font-size: 0.95rem;
-      overflow-wrap: anywhere;
-    }
-
-    .portfolio-card .article-container {
+    .skill-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem 0.7rem;
+      gap: 0.9rem 0.7rem;
+      width: 100%;
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-width: 0;
       text-align: left;
     }
 
-    .portfolio-card .article-container article {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.5rem;
-      min-width: 0;
-    }
-
-    .portfolio-card .article-container article h3 {
-      overflow-wrap: anywhere;
-    }
-
-    .portfolio-card .article-container .icon {
+    .skill-item img {
+      width: 19px;
+      height: 19px;
       flex-shrink: 0;
     }
 
-    .project-card {
-      height: 100%;
+    .skill-item h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
     }
 
-    .project-card .project-img {
+    /* Work experience */
+    #work-experience .experience-details-container {
       width: 100%;
-      height: 190px;
-      object-fit: cover;
-      border-radius: 1.5rem;
     }
 
-    .project-card .project-description {
-      flex-grow: 1;
-      margin: 0.8rem 0 1.2rem;
-    }
-
-    .project-card .btn-container {
-      margin-top: auto;
-    }
-
-    .experience-card {
+    .work-experience-card {
+      max-width: 1000px;
+      margin: 0 auto;
       text-align: left;
+      padding: 2rem;
     }
 
-    .experience-card ul {
-      margin: 1rem 0 0 1.5rem;
-      line-height: 1.9;
+    .work-experience-card h2 {
+      margin-bottom: 0.5rem;
     }
 
-    .experience-card .experience-meta {
-      color: rgb(85, 85, 85);
+    .work-experience-card .job-title {
+      font-size: 1.05rem;
+      font-weight: 600;
       margin-bottom: 1rem;
     }
 
-    .section-intro {
-      max-width: 850px;
-      margin: 0 auto 2rem;
-      text-align: center;
-      line-height: 1.8;
+    .work-experience-card p {
+      line-height: 1.7;
+      margin-bottom: 1rem;
     }
 
-    @media screen and (max-width: 1050px) {
-      .portfolio-grid {
+    .responsibility-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem 1.5rem;
+      margin-top: 1.2rem;
+    }
+
+    .responsibility-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      line-height: 1.6;
+    }
+
+    .responsibility-item img {
+      width: 19px;
+      height: 19px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    /* Projects: consistent card arrangement */
+    #projects .experience-details-container {
+      width: 100%;
+    }
+
+    #projects .about-containers {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: stretch;
+      gap: 1.2rem;
+    }
+
+    #projects .project-card {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.2rem;
+    }
+
+    #projects .article-container {
+      width: 100%;
+      height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    #projects .project-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .project-visual {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      text-align: center;
+      color: #fff;
+      border-radius: 1rem;
+      gap: 0.6rem;
+    }
+
+    .project-visual strong {
+      font-size: 1.25rem;
+    }
+
+    .project-visual span {
+      font-size: 0.9rem;
+    }
+
+    .adaptive-visual {
+      background: linear-gradient(135deg, #253b80, #647bd4);
+    }
+
+    .solar-visual {
+      background: linear-gradient(135deg, #174d3c, #58a879);
+    }
+
+    .filter-visual {
+      background: linear-gradient(135deg, #343434, #777777);
+    }
+
+    .project-title {
+      min-height: 2.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .project-description {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      text-align: center;
+      margin: 0.2rem 0 1.2rem;
+      flex-grow: 1;
+    }
+
+    #projects .btn-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: auto;
+    }
+
+    #projects .project-btn {
+      flex: 1 1 100px;
+      min-width: 0;
+      padding: 0.7rem 0.6rem;
+      font-size: 0.85rem;
+    }
+
+    /* Contact */
+    .contact-info-container p {
+      overflow-wrap: anywhere;
+    }
+
+    /* Tablet */
+    @media screen and (max-width: 1100px) {
+      #experience .about-containers,
+      #projects .about-containers {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      #experience .skill-card {
+        min-height: auto;
       }
     }
 
+    /* Mobile */
     @media screen and (max-width: 650px) {
-      .portfolio-grid {
+      #about .about-containers,
+      #experience .about-containers,
+      #projects .about-containers {
         grid-template-columns: 1fr;
       }
 
-      .portfolio-card {
-        padding: 1.2rem;
-      }
-
-      .portfolio-card .article-container {
+      .skill-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
-      .project-card .project-img {
+      .responsibility-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .work-experience-card {
+        padding: 1.3rem;
+      }
+
+      #projects .article-container {
         height: 210px;
+      }
+
+      #projects .project-card {
+        padding: 1.2rem;
+      }
+
+      #projects .project-btn {
+        flex: 1 1 110px;
       }
     }
   </style>
@@ -141,8 +298,7 @@
 
 <body>
 
-  <!-- ================= NAVIGATION ================= -->
-
+  <!-- DESKTOP NAVIGATION -->
   <nav id="desktop-nav">
     <div class="logo">Yohanna, Nathaniel Esla</div>
 
@@ -157,6 +313,7 @@
     </div>
   </nav>
 
+  <!-- MOBILE NAVIGATION -->
   <nav id="hamburger-nav">
     <div class="logo">Yohanna, Nathaniel Esla</div>
 
@@ -177,20 +334,17 @@
     </div>
   </nav>
 
-
-  <!-- ================= PROFILE ================= -->
-
+  <!-- PROFILE -->
   <section id="profile">
 
     <div class="profilePic">
       <img
         src="./assets/profile.png"
-        alt="Yohanna Nathaniel Esla"
+        alt="Nathaniel Esla Yohanna profile picture"
       />
     </div>
 
     <div class="section__text">
-
       <p class="section__text__p1">Hello, I'm</p>
 
       <h1 class="title">Yohanna, Nathaniel Esla</h1>
@@ -203,7 +357,7 @@
 
         <button
           class="btn btn-color-2"
-          onclick="window.open('./assets/My_Resume.pdf', '_blank')"
+          onclick="window.open('./assets/My_Resume.pdf')"
         >
           Download CV
         </button>
@@ -221,26 +375,23 @@
 
         <img
           src="./assets/linkedin.png"
-          alt="LinkedIn profile"
+          alt="My LinkedIn profile"
           class="icon"
-          onclick="window.open('https://www.linkedin.com/in/nathaniel-yohanna-0b7a41237', '_blank')"
+          onclick="location.href='https://www.linkedin.com/in/nathaniel-yohanna-0b7a41237'"
         />
 
         <img
           src="./assets/github.png"
-          alt="GitHub profile"
+          alt="My GitHub profile"
           class="icon"
-          onclick="window.open('https://github.com/NathanielE2020', '_blank')"
+          onclick="location.href='https://github.com/NathanielE2020'"
         />
 
       </div>
-
     </div>
   </section>
 
-
-  <!-- ================= ABOUT ================= -->
-
+  <!-- ABOUT -->
   <section id="about">
 
     <p class="section__text__p1">Get To Know More</p>
@@ -271,10 +422,7 @@
 
             <h3>Experience</h3>
 
-            <p>
-              2+ years<br />
-              Software & Embedded Development
-            </p>
+            <p>2+ years<br />Software Development</p>
 
           </div>
 
@@ -295,24 +443,17 @@
         </div>
 
         <div class="text-container">
-
           <p>
-            I am a passionate Software Developer and Embedded Systems
-            Engineer with over 2 years of experience building web
-            applications and practical hardware-software solutions.
+            I am a passionate Software Developer with over 2 years of
+            experience building web applications using C#, ASP.NET Core,
+            JavaScript and modern web technologies. My expertise includes
+            developing scalable and maintainable solutions that solve
+            real-world problems.
 
-            My software development expertise includes C#, ASP.NET Core,
-            JavaScript, SQL Server, REST APIs and modern web technologies.
-
-            I also work with ESP32 microcontrollers, Raspberry Pi,
-            Arduino, Embedded C/C++, IoT development and hardware-software
-            integration.
-
-            I enjoy combining software engineering and embedded
-            technologies to develop scalable applications, intelligent
-            systems and practical solutions to real-world problems.
+            I also work with embedded systems and IoT technologies,
+            developing solutions involving microcontrollers, hardware
+            integration and connected devices.
           </p>
-
         </div>
 
       </div>
@@ -327,214 +468,168 @@
 
   </section>
 
-
-  <!-- ================= TECHNICAL SKILLS ================= -->
-
+  <!-- TECHNICAL SKILLS -->
   <section id="experience">
 
     <p class="section__text__p1">Explore My Technical</p>
 
-    <h1 class="title">Skills & Expertise</h1>
+    <h1 class="title">Skills</h1>
 
-    <p class="section-intro">
-      Technologies, tools and engineering disciplines I work with
-      across software development, backend engineering and embedded systems.
-    </p>
+    <div class="experience-details-container">
 
-    <div class="portfolio-grid">
+      <div class="about-containers">
 
-      <!-- FRONTEND SKILLS -->
+        <!-- FRONTEND SKILLS -->
+        <div class="details-container skill-card">
 
-      <div class="portfolio-card">
+          <h2 class="experience-sub-title">Frontend Development</h2>
 
-        <h2>Frontend Development</h2>
+          <div class="skill-grid">
 
-        <div class="article-container">
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>HTML5</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>HTML5</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>CSS3</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>CSS3</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>React</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>React</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>JavaScript</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>JavaScript</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Bootstrap</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Bootstrap</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Git/GitHub</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Git/GitHub</h3></div>
-          </article>
-
+          </div>
         </div>
-      </div>
 
+        <!-- BACKEND SKILLS -->
+        <div class="details-container skill-card">
 
-      <!-- BACKEND SKILLS -->
+          <h2 class="experience-sub-title">Backend Development</h2>
 
-      <div class="portfolio-card">
+          <div class="skill-grid">
 
-        <h2>Backend Development</h2>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>SQL Server</h3>
+            </article>
 
-        <div class="article-container">
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Solidity</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>SQL Server</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>C#</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Solidity</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>ASP.NET Core</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>C#</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Arduino</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>ASP.NET Core</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>MySQL</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Entity Framework Core</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Entity Framework</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>MySQL</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>REST APIs</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>REST APIs</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>LINQ</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>LINQ</h3></div>
-          </article>
-
+          </div>
         </div>
-      </div>
 
+        <!-- EMBEDDED SYSTEMS AND IOT -->
+        <div class="details-container skill-card">
 
-      <!-- EMBEDDED SYSTEMS -->
+          <h2 class="experience-sub-title">Embedded Systems & IoT</h2>
 
-      <div class="portfolio-card">
+          <div class="skill-grid">
 
-        <h2>Embedded Systems & IoT</h2>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Embedded C/C++</h3>
+            </article>
 
-        <div class="article-container">
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>ESP32</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Embedded Systems</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Raspberry Pi</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>ESP32</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>ESP8266</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Raspberry Pi</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Microcontrollers</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Arduino</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>IoT Systems</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Embedded C/C++</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>MQTT</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>IoT Development</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Sensor Integration</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Microcontrollers</h3></div>
-          </article>
+            <article class="skill-item">
+              <img src="./assets/checkmark.png" alt="" class="icon" />
+              <h3>Hardware Integration</h3>
+            </article>
 
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Hardware Integration</h3></div>
-          </article>
-
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>MQTT</h3></div>
-          </article>
-
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Sensor Integration</h3></div>
-          </article>
-
+          </div>
         </div>
+
       </div>
-
-
-      <!-- TOOLS AND ENGINEERING -->
-
-      <div class="portfolio-card">
-
-        <h2>Development Tools & Engineering</h2>
-
-        <div class="article-container">
-
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Visual Studio</h3></div>
-          </article>
-
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Visual Studio Code</h3></div>
-          </article>
-
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Arduino IDE</h3></div>
-          </article>
-
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>SQL Management</h3></div>
-          </article>
-
-          <article>
-            <img src="./assets/checkmark.png" alt="" class="icon" />
-            <div><h3>Git Version Control</h3></div>
-          </article>
-
-        </div>
-      </div>
-
     </div>
 
     <img
@@ -546,47 +641,63 @@
 
   </section>
 
-
-  <!-- ================= PROFESSIONAL EXPERIENCE ================= -->
-
+  <!-- PROFESSIONAL EXPERIENCE -->
   <section id="work-experience">
 
-    <p class="section__text__p1">My Professional Journey</p>
+    <p class="section__text__p1">My Professional Background</p>
 
-    <h1 class="title">Professional Experience</h1>
+    <h1 class="title">Work Experience</h1>
 
-    <div class="portfolio-grid">
+    <div class="experience-details-container">
 
-      <!-- FILTER OS -->
+      <div class="details-container work-experience-card">
 
-      <div class="portfolio-card experience-card">
+        <h2>Filter OS</h2>
 
-        <h2>Embedded Systems Engineer</h2>
-
-        <h3>Filter OS</h3>
-
-        <p class="experience-meta">
-          Embedded Systems | IoT | Access Control
+        <p class="job-title">
+          Embedded Systems Engineer
         </p>
 
         <p>
-          Worked on the development and deployment of an embedded
-          access-control security system integrating ESP32
-          microcontrollers with a Raspberry Pi running the system database.
+          Worked on the development and deployment of an Access Control
+          Security System using ESP32 microcontrollers and a Raspberry Pi
+          running the system database.
         </p>
 
-        <h3 style="margin-top:1.2rem;">Key Contributions</h3>
+        <div class="responsibility-grid">
 
-        <ul>
-          <li>Developed an embedded access-control security solution.</li>
-          <li>Integrated ESP32 microcontrollers with Raspberry Pi.</li>
-          <li>Implemented database functionality on Raspberry Pi.</li>
-          <li>Integrated hardware and software components.</li>
-          <li>Successfully deployed the access-control system.</li>
-        </ul>
+          <div class="responsibility-item">
+            <img src="./assets/checkmark.png" alt="" />
+            <span>Developed an embedded access control solution.</span>
+          </div>
+
+          <div class="responsibility-item">
+            <img src="./assets/checkmark.png" alt="" />
+            <span>Worked with ESP32 microcontrollers.</span>
+          </div>
+
+          <div class="responsibility-item">
+            <img src="./assets/checkmark.png" alt="" />
+            <span>Integrated the embedded system with a Raspberry Pi database environment.</span>
+          </div>
+
+          <div class="responsibility-item">
+            <img src="./assets/checkmark.png" alt="" />
+            <span>Contributed to the successful deployment of the security system.</span>
+          </div>
+
+        </div>
+
+        <div class="btn-container" style="margin-top: 1.5rem;">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('https://www.filter.com.ng/', '_blank')"
+          >
+            Filter OS Website
+          </button>
+        </div>
 
       </div>
-
     </div>
 
     <img
@@ -598,301 +709,249 @@
 
   </section>
 
-
-  <!-- ================= PROJECTS ================= -->
-
+  <!-- PROJECTS -->
   <section id="projects">
 
-    <p class="section__text__p1">Explore My Development Work</p>
+    <p class="section__text__p1">Browse My Recent</p>
 
-    <h1 class="title">Projects & Implementations</h1>
+    <h1 class="title">Projects</h1>
 
-    <p class="section-intro">
-      A collection of software applications, embedded systems and
-      engineering projects demonstrating practical problem-solving
-      through technology.
-    </p>
+    <div class="experience-details-container">
 
-    <div class="portfolio-grid">
+      <div class="about-containers">
 
+        <!-- ORIGINAL PROJECT ONE -->
+        <div class="details-container color-container project-card">
 
-      <!-- ORIGINAL PROJECT ONE - PRESERVED -->
+          <div class="article-container">
+            <img
+              src="./assets/project.png"
+              alt="Project One"
+              class="project-img"
+            />
+          </div>
 
-      <div class="portfolio-card project-card color-container">
+          <h2 class="experience-sub-title project-title">
+            Project One
+          </h2>
 
-        <div class="article-container">
-          <img
-            src="./assets/project.png"
-            alt="Project One"
-            class="project-img"
-          />
+          <p class="project-description">
+            One of my software development projects.
+          </p>
+
+          <div class="btn-container">
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://github.com/NathanielE2020', '_blank')"
+            >
+              Github
+            </button>
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://www.filter.com.ng/', '_blank')"
+            >
+              Live Demo
+            </button>
+
+          </div>
         </div>
 
-        <h2 class="experience-sub-title project-title">
-          Project One
-        </h2>
+        <!-- ORIGINAL PROJECT TWO -->
+        <div class="details-container color-container project-card">
 
-        <p class="project-description">
-          Existing portfolio project. Original project links retained.
-        </p>
+          <div class="article-container">
+            <img
+              src="./assets/project1.png"
+              alt="Project Two"
+              class="project-img"
+            />
+          </div>
 
-        <div class="btn-container">
+          <h2 class="experience-sub-title project-title">
+            Project Two
+          </h2>
 
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="location.href='https://github.com/NathanielE2020'"
-          >
-            GitHub
-          </button>
+          <p class="project-description">
+            One of my software development projects.
+          </p>
 
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="location.href='https://www.filter.com.ng/'"
-          >
-            Live Demo
-          </button>
+          <div class="btn-container">
 
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://github.com/NathanielE2020', '_blank')"
+            >
+              Github
+            </button>
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://www.filter.com.ng/', '_blank')"
+            >
+              Live Demo
+            </button>
+
+          </div>
+        </div>
+
+        <!-- ORIGINAL PROJECT THREE -->
+        <div class="details-container color-container project-card">
+
+          <div class="article-container">
+            <img
+              src="./assets/project3.png"
+              alt="Project Three"
+              class="project-img"
+            />
+          </div>
+
+          <h2 class="experience-sub-title project-title">
+            Project Three
+          </h2>
+
+          <p class="project-description">
+            A web-based smart home project.
+          </p>
+
+          <div class="btn-container">
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://github.com/NathanielE2020', '_blank')"
+            >
+              Github
+            </button>
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://smarthome-theta-opal.vercel.app/index.html', '_blank')"
+            >
+              Live Demo
+            </button>
+
+          </div>
+        </div>
+
+        <!-- ADAPTIVE LEARNING SYSTEM -->
+        <div class="details-container color-container project-card">
+
+          <div class="article-container">
+            <div class="project-visual adaptive-visual">
+              <strong>Adaptive Learning System</strong>
+              <span>AI | .NET 8 | Python</span>
+            </div>
+          </div>
+
+          <h2 class="experience-sub-title project-title">
+            Adaptive Learning System
+          </h2>
+
+          <p class="project-description">
+            An AI-powered learning platform designed to generate
+            automated quizzes and video lessons from academic PDFs.
+            Built with ASP.NET Core MVC and a Python AI service.
+          </p>
+
+          <div class="btn-container">
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://github.com/NathanielE2020/AdaptiveLearningSystem', '_blank')"
+            >
+              Github
+            </button>
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://adaptivelearningsystem.onrender.com', '_blank')"
+            >
+              Live Demo
+            </button>
+
+          </div>
+        </div>
+
+        <!-- SOLARGUARD -->
+        <div class="details-container color-container project-card">
+
+          <div class="article-container">
+            <div class="project-visual solar-visual">
+              <strong>SolarGuard</strong>
+              <span>Embedded Systems | IoT | Solar</span>
+            </div>
+          </div>
+
+          <h2 class="experience-sub-title project-title">
+            SolarGuard
+          </h2>
+
+          <p class="project-description">
+            A smart solar-powered street lighting system for campuses
+            and estates, combining microcontrollers, sensor monitoring
+            and an IoT dashboard.
+          </p>
+
+          <div class="btn-container">
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://github.com/NathanielE2020/Solarguard', '_blank')"
+            >
+              Github
+            </button>
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://solarguard-2wsn.onrender.com', '_blank')"
+            >
+              Live Demo
+            </button>
+
+          </div>
+        </div>
+
+        <!-- FILTER OS ACCESS CONTROL -->
+        <div class="details-container color-container project-card">
+
+          <div class="article-container">
+            <div class="project-visual filter-visual">
+              <strong>Access Control Security System</strong>
+              <span>ESP32 | Raspberry Pi</span>
+            </div>
+          </div>
+
+          <h2 class="experience-sub-title project-title">
+            Access Control Security System
+          </h2>
+
+          <p class="project-description">
+            An embedded security system developed and deployed using
+            ESP32 microcontrollers and a Raspberry Pi running the
+            database.
+          </p>
+
+          <div class="btn-container">
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://github.com/NathanielE2020', '_blank')"
+            >
+              Github
+            </button>
+
+            <button
+              class="btn btn-color-2 project-btn"
+              onclick="window.open('https://www.filter.com.ng/', '_blank')"
+            >
+              Live Demo
+            </button>
+
+          </div>
         </div>
 
       </div>
-
-
-      <!-- ORIGINAL PROJECT TWO - PRESERVED -->
-
-      <div class="portfolio-card project-card color-container">
-
-        <div class="article-container">
-          <img
-            src="./assets/project1.png"
-            alt="Project Two"
-            class="project-img"
-          />
-        </div>
-
-        <h2 class="experience-sub-title project-title">
-          Project Two
-        </h2>
-
-        <p class="project-description">
-          Existing portfolio project. Original project links retained.
-        </p>
-
-        <div class="btn-container">
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="location.href='https://github.com/NathanielE2020'"
-          >
-            GitHub
-          </button>
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="location.href='https://www.filter.com.ng/'"
-          >
-            Live Demo
-          </button>
-
-        </div>
-
-      </div>
-
-
-      <!-- ORIGINAL PROJECT THREE - PRESERVED -->
-
-      <div class="portfolio-card project-card color-container">
-
-        <div class="article-container">
-          <img
-            src="./assets/project3.png"
-            alt="Project Three"
-            class="project-img"
-          />
-        </div>
-
-        <h2 class="experience-sub-title project-title">
-          Project Three
-        </h2>
-
-        <p class="project-description">
-          Existing portfolio project. Original project links retained.
-        </p>
-
-        <div class="btn-container">
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="location.href='#'"
-          >
-            GitHub
-          </button>
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="location.href='https://smarthome-theta-opal.vercel.app/index.html'"
-          >
-            Live Demo
-          </button>
-
-        </div>
-
-      </div>
-
-
-      <!-- ADDITIONAL PROJECT: ADAPTIVE LEARNING -->
-
-      <div class="portfolio-card project-card color-container">
-
-        <div class="article-container">
-          <img
-            src="./assets/project.png"
-            alt="Adaptive Learning System"
-            class="project-img"
-          />
-        </div>
-
-        <h2 class="experience-sub-title project-title">
-          Adaptive Learning System
-        </h2>
-
-        <p class="project-description">
-          An AI-assisted academic learning platform built with
-          ASP.NET Core and Python, focusing on automated quiz
-          generation and video lessons from academic PDFs.
-        </p>
-
-        <div class="btn-container">
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="window.open('https://github.com/NathanielE2020/AdaptiveLearningSystem', '_blank')"
-          >
-            GitHub
-          </button>
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="window.open('https://adaptivelearningsystem.onrender.com', '_blank')"
-          >
-            Live Demo
-          </button>
-
-        </div>
-
-      </div>
-
-
-      <!-- ADDITIONAL PROJECT: SOLARGUARD -->
-
-      <div class="portfolio-card project-card color-container">
-
-        <div class="article-container">
-          <img
-            src="./assets/project1.png"
-            alt="SolarGuard Smart Lighting"
-            class="project-img"
-          />
-        </div>
-
-        <h2 class="experience-sub-title project-title">
-          SolarGuard Smart Lighting
-        </h2>
-
-        <p class="project-description">
-          A smart solar-powered street-lighting system for
-          campuses and estates, combining embedded hardware,
-          sensor monitoring, wireless communication and a web dashboard.
-        </p>
-
-        <div class="btn-container">
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="window.open('https://github.com/NathanielE2020/Solarguard', '_blank')"
-          >
-            GitHub
-          </button>
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="window.open('https://solarguard-2wsn.onrender.com', '_blank')"
-          >
-            Live Demo
-          </button>
-
-        </div>
-
-      </div>
-
-
-      <!-- ADDITIONAL PROJECT: FILTER OS -->
-
-      <div class="portfolio-card project-card color-container">
-
-        <div class="article-container">
-          <img
-            src="./assets/project3.png"
-            alt="Access Control Security System"
-            class="project-img"
-          />
-        </div>
-
-        <h2 class="experience-sub-title project-title">
-          Access Control Security System
-        </h2>
-
-        <p class="project-description">
-          A successfully deployed embedded access-control security
-          system integrating ESP32 microcontrollers with a Raspberry Pi
-          running the system database.
-        </p>
-
-        <div class="btn-container">
-
-          <button
-            class="btn btn-color-2 project-btn"
-            onclick="window.open('https://github.com/NathanielE2020', '_blank')"
-          >
-            GitHub Profile
-          </button>
-
-        </div>
-
-        <p style="margin-top:1rem;">
-          <strong>Professional Project | Filter OS</strong>
-        </p>
-
-      </div>
-
-
-      <!-- ADDITIONAL PROJECT: SYNQ BEAD -->
-
-      <div class="portfolio-card project-card color-container">
-
-        <div class="article-container">
-          <img
-            src="./assets/project.png"
-            alt="SYNQ Bead wearable technology"
-            class="project-img"
-          />
-        </div>
-
-        <h2 class="experience-sub-title project-title">
-          SYNQ Bead
-        </h2>
-
-        <p class="project-description">
-          An ongoing compact wearable technology project exploring
-          embedded electronics, Bluetooth connectivity, touch
-          interaction and voice-enabled functionality.
-        </p>
-
-        <p style="margin-top:1rem;">
-          <strong>In Development</strong>
-        </p>
-
-      </div>
-
     </div>
 
     <img
@@ -904,9 +963,7 @@
 
   </section>
 
-
-  <!-- ================= CONTACT ================= -->
-
+  <!-- CONTACT -->
   <section id="contact">
 
     <p class="section__text__p1">Get in Touch</p>
@@ -940,11 +997,7 @@
         />
 
         <p>
-          <a
-            href="https://www.linkedin.com/in/nathaniel-yohanna-0b7a41237"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://www.linkedin.com/in/nathaniel-yohanna-0b7a41237" target="_blank">
             LinkedIn
           </a>
         </p>
@@ -960,11 +1013,7 @@
         />
 
         <p>
-          <a
-            href="https://github.com/NathanielE2020"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://github.com/NathanielE2020" target="_blank">
             GitHub
           </a>
         </p>
@@ -975,27 +1024,21 @@
 
   </section>
 
-
-  <!-- ================= FOOTER ================= -->
-
+  <!-- FOOTER -->
   <footer>
 
     <nav>
-
       <div class="nav-links-container">
 
         <ul class="nav-links">
-
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Skills</a></li>
           <li><a href="#work-experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
-
         </ul>
 
       </div>
-
     </nav>
 
     <p>
@@ -1007,6 +1050,11 @@
   </footer>
 
   <script src="script.js"></script>
+
+  <script>
+    // Automatically update copyright year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
