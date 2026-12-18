@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Adaptive Learning System</title>
+  <desc id="desc">A clean dashboard illustration with a personalized learning path and progress cards.</desc>
+  <rect width="1200" height="760" fill="#f3f3f3"/>
+  <rect x="110" y="92" width="980" height="576" rx="30" fill="#fff" stroke="#c8c8c8" stroke-width="4"/>
+  <path d="M140 92h920a30 30 0 0 1 30 30v72H110v-72a30 30 0 0 1 30-30Z" fill="#353535"/>
+  <circle cx="157" cy="146" r="10" fill="#fff" opacity=".9"/>
+  <circle cx="190" cy="146" r="10" fill="#fff" opacity=".65"/>
+  <circle cx="223" cy="146" r="10" fill="#fff" opacity=".4"/>
+  <rect x="278" y="132" width="350" height="28" rx="14" fill="#fff" opacity=".16"/>
+  <rect x="155" y="230" width="275" height="386" rx="20" fill="#f7f7f7" stroke="#dedede" stroke-width="3"/>
+  <rect x="184" y="266" width="148" height="18" rx="9" fill="#777"/>
+  <rect x="184" y="302" width="205" height="12" rx="6" fill="#d0d0d0"/>
+  <rect x="184" y="350" width="216" height="64" rx="14" fill="#353535"/>
+  <circle cx="216" cy="382" r="14" fill="#fff"/>
+  <rect x="245" y="370" width="132" height="10" rx="5" fill="#fff" opacity=".9"/>
+  <rect x="245" y="389" width="90" height="8" rx="4" fill="#fff" opacity=".55"/>
+  <rect x="184" y="432" width="216" height="64" rx="14" fill="#fff" stroke="#dedede" stroke-width="3"/>
+  <circle cx="216" cy="464" r="14" fill="#b7b7b7"/>
+  <rect x="245" y="452" width="132" height="10" rx="5" fill="#777"/>
+  <rect x="245" y="471" width="90" height="8" rx="4" fill="#c8c8c8"/>
+  <rect x="184" y="514" width="216" height="64" rx="14" fill="#fff" stroke="#dedede" stroke-width="3"/>
+  <circle cx="216" cy="546" r="14" fill="#b7b7b7"/>
+  <rect x="245" y="534" width="132" height="10" rx="5" fill="#777"/>
+  <rect x="245" y="553" width="90" height="8" rx="4" fill="#c8c8c8"/>
+  <rect x="468" y="230" width="570" height="208" rx="20" fill="#fafafa" stroke="#dedede" stroke-width="3"/>
+  <rect x="506" y="268" width="220" height="18" rx="9" fill="#353535"/>
+  <rect x="506" y="302" width="360" height="12" rx="6" fill="#d0d0d0"/>
+  <rect x="506" y="352" width="495" height="18" rx="9" fill="#e4e4e4"/>
+  <rect x="506" y="352" width="326" height="18" rx="9" fill="#777"/>
+  <rect x="506" y="394" width="105" height="24" rx="12" fill="#353535"/>
+  <rect x="468" y="464" width="270" height="152" rx="20" fill="#f7f7f7" stroke="#dedede" stroke-width="3"/>
+  <rect x="500" y="496" width="138" height="14" rx="7" fill="#777"/>
+  <rect x="500" y="526" width="206" height="12" rx="6" fill="#d0d0d0"/>
+  <path d="M505 587c30-34 56-30 82-8s43 15 65-7 39-25 54-18" fill="none" stroke="#353535" stroke-width="8" stroke-linecap="round"/>
+  <rect x="768" y="464" width="270" height="152" rx="20" fill="#f7f7f7" stroke="#dedede" stroke-width="3"/>
+  <rect x="800" y="496" width="138" height="14" rx="7" fill="#777"/>
+  <rect x="800" y="526" width="206" height="12" rx="6" fill="#d0d0d0"/>
+  <circle cx="867" cy="574" r="23" fill="#353535"/>
+  <circle cx="927" cy="574" r="23" fill="#a8a8a8"/>
+  <circle cx="987" cy="574" r="23" fill="#d6d6d6"/>
+</svg>
